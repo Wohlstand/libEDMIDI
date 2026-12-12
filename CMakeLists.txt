@@ -17,6 +17,8 @@ if(NOT CMAKE_ARCHIVE_OUTPUT_DIRECTORY)
     set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
 endif()
 
+add_definitions(-DBW_POINTER_SIZE=${CMAKE_SIZEOF_VOID_P})
+
 #===========================================================================================
 
 # Disable bogus MSVC warnings
